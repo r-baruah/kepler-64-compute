@@ -1,11 +1,11 @@
 # External full-strength reference match (no UCI_LimitStrength handicapping):
-# Kepler-64 vs Simbelmyne v1.0.0 (full-strength Rust UCI engine with PeSTO tapered PSTs).
+# Kepler-64 vs Rustic Alpha 3.0.0 (CCRL-rated full-strength Rust UCI engine).
 name: external-match
 
 on:
   workflow_dispatch:
     inputs:
-      name: { description: "result name (results/match-<name>.json)", default: "gen004-vs-simbelmyne100" }
+      name: { description: "result name (results/match-<name>.json)", default: "gen004-vs-rustic3" }
       gen: { description: "generation file", default: "engine/data/generations/gen-004.json" }
       openings: { description: "openings (each played with both colours)", default: "100" }
       shards: { description: "shards", default: "10" }
@@ -28,14 +28,14 @@ jobs:
         with: { workspaces: engine }
       - run: cargo build --release --locked -p kepler-uci -p kepler-train
         working-directory: engine
-      - name: Simbelmyne v1.0.0 (full-strength static Rust UCI baseline)
-        env: { GH_TOKEN: "${{ github.token }}" }
+      - name: Rustic Alpha 3.0.0 (CCRL static Linux x86-64 binary)
         run: |
           mkdir -p bin
-          gh release download v1.0.0 -R sroelants/simbelmyne -p 'simbelmyne-main-x86_64-v1' -O bin/simbelmyne
-          chmod +x bin/simbelmyne
+          curl -fsSL "https://codeberg.org/mvanthoor/rustic/releases/download/alpha-3.0.0/rustic-alpha-ccrl.zip" -o rustic.zip
+          unzip -p rustic.zip rustic-alpha-ccrl/rustic-alpha-3.0.0-linux64 > bin/rustic
+          chmod +x bin/rustic
           cp engine/target/release/kepler engine/target/release/kepler-train bin/
-          printf 'uci\nisready\nquit\n' | bin/simbelmyne | tee /tmp/uci_check.txt
+          printf 'uci\nisready\nquit\n' | bin/rustic | tee /tmp/uci_check.txt
           grep -q '^uciok' /tmp/uci_check.txt
           grep -q '^readyok' /tmp/uci_check.txt
       - uses: actions/upload-artifact@v4
@@ -61,7 +61,7 @@ jobs:
           grep -v '^#' engine/data/openings/balanced-200.epd | sed -n "$((start + 1)),$((start + per))p" > openings.epd
           bin/kepler-train match \
             --a "$PWD/bin/kepler" --a-name kepler --a-opt "Generation=$PWD/${{ inputs.gen }}" --a-opt Hash=32 \
-            --b "$PWD/bin/simbelmyne" --b-name "simbelmyne-v1.0.0" \
+            --b "$PWD/bin/rustic" --b-name "rustic-alpha-3.0.0" --b-opt Hash=32 \
             --openings openings.epd --tc ${{ inputs.tc }} --concurrency 2 --max-plies 400 \
             --out "m-${{ matrix.k }}.json" --pgn "m-${{ matrix.k }}.pgn"
       - uses: actions/upload-artifact@v4
@@ -96,7 +96,7 @@ jobs:
           out = {
               "name": "${{ inputs.name }}",
               "gen": "${{ inputs.gen }}",
-              "opponent": "Simbelmyne v1.0.0 (full strength, Rust PeSTO tapered PSTs, sroelants/simbelmyne v1.0.0)",
+              "opponent": "Rustic Alpha 3.0.0 (full strength, CCRL-rated Rust UCI engine, tapered PSTs)",
               "tc": "${{ inputs.tc }}",
               "deterministic": False,
               "run": "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}",
