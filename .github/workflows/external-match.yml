@@ -1,11 +1,11 @@
 # External full-strength reference match (no UCI_LimitStrength handicapping):
-# Kepler-64 vs MinimalChess 0.4.1 (full-strength tapered Piece-Square Tables, ~1950 CCRL).
+# Kepler-64 vs Simbelmyne v1.0.0 (full-strength Rust UCI engine with PeSTO tapered PSTs).
 name: external-match
 
 on:
   workflow_dispatch:
     inputs:
-      name: { description: "result name (results/match-<name>.json)", default: "gen004-vs-minimalchess041" }
+      name: { description: "result name (results/match-<name>.json)", default: "gen004-vs-simbelmyne100" }
       gen: { description: "generation file", default: "engine/data/generations/gen-004.json" }
       openings: { description: "openings (each played with both colours)", default: "100" }
       shards: { description: "shards", default: "10" }
@@ -28,17 +28,16 @@ jobs:
         with: { workspaces: engine }
       - run: cargo build --release --locked -p kepler-uci -p kepler-train
         working-directory: engine
-      - name: MinimalChess 0.4.1 (full-strength tapered PST baseline)
+      - name: Simbelmyne v1.0.0 (full-strength static Rust UCI baseline)
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          mkdir -p bin mc
-          gh release download v0.4 -R lithander/MinimalChessEngine -p 'MinimalChess.0.4.1.Linux.zip' -D mc
-          unzip -q mc/MinimalChess.0.4.1.Linux.zip -d mc/out
-          MC_BIN="$(find mc/out -maxdepth 3 -type f -name 'MinimalChess*' | head -1)"
-          cp "$MC_BIN" bin/minimalchess
-          chmod +x bin/minimalchess
+          mkdir -p bin
+          gh release download v1.0.0 -R sroelants/simbelmyne -p 'simbelmyne-main-x86_64-v1' -O bin/simbelmyne
+          chmod +x bin/simbelmyne
           cp engine/target/release/kepler engine/target/release/kepler-train bin/
-          printf 'uci\nquit\n' | bin/minimalchess | head -5
+          printf 'uci\nisready\nquit\n' | bin/simbelmyne | tee /tmp/uci_check.txt
+          grep -q '^uciok' /tmp/uci_check.txt
+          grep -q '^readyok' /tmp/uci_check.txt
       - uses: actions/upload-artifact@v4
         with: { name: extmatch-bin, path: bin/, retention-days: 2 }
       - id: m
@@ -62,7 +61,7 @@ jobs:
           grep -v '^#' engine/data/openings/balanced-200.epd | sed -n "$((start + 1)),$((start + per))p" > openings.epd
           bin/kepler-train match \
             --a "$PWD/bin/kepler" --a-name kepler --a-opt "Generation=$PWD/${{ inputs.gen }}" --a-opt Hash=32 \
-            --b "$PWD/bin/minimalchess" --b-name "minimalchess-0.4.1" \
+            --b "$PWD/bin/simbelmyne" --b-name "simbelmyne-v1.0.0" \
             --openings openings.epd --tc ${{ inputs.tc }} --concurrency 2 --max-plies 400 \
             --out "m-${{ matrix.k }}.json" --pgn "m-${{ matrix.k }}.pgn"
       - uses: actions/upload-artifact@v4
@@ -97,7 +96,7 @@ jobs:
           out = {
               "name": "${{ inputs.name }}",
               "gen": "${{ inputs.gen }}",
-              "opponent": "MinimalChess 0.4.1 (full strength, tapered PSTs, lithander/MinimalChessEngine v0.4)",
+              "opponent": "Simbelmyne v1.0.0 (full strength, Rust PeSTO tapered PSTs, sroelants/simbelmyne v1.0.0)",
               "tc": "${{ inputs.tc }}",
               "deterministic": False,
               "run": "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}",
