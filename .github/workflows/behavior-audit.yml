@@ -1,0 +1,224 @@
+# Behavioral audit: 200 startpos self-play games per universe at depth 4
+# (no human opening book) to measure emergent chess habits across universes.
+name: behavior-audit
+
+on:
+  workflow_dispatch:
+    inputs:
+      name: { description: "result prefix (results/<name>.json)", default: "behavior-gen004-d4" }
+      games: { description: "games per universe", default: "200" }
+      depth: { description: "search depth", default: "4" }
+      max_plies: { description: "max plies per game", default: "200" }
+      explore_plies: { description: "exploration plies from startpos", default: "6" }
+      seed: { description: "base seed", default: "20261218" }
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: pinned toolchain (engine/rust-toolchain.toml)
+        working-directory: engine
+        run: rustup toolchain install && rustc --version
+      - uses: Swatinem/rust-cache@v2
+        with: { workspaces: engine }
+      - run: cargo build --release --locked -p kepler-train
+        working-directory: engine
+      - name: determinism check (docs/v1/08 rule D8)
+        working-directory: engine
+        run: target/release/kepler-train determinism-check --reference data/determinism/reference.json
+      - uses: actions/upload-artifact@v4
+        with: { name: kepler-train-beh, path: engine/target/release/kepler-train, retention-days: 2 }
+
+  play:
+    needs: build
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        universe:
+          - { slug: "home", name: "Home (Gen 4)", gen: "engine/data/generations/gen-004.json" }
+          - { slug: "material", name: "Material only", gen: "engine/data/ablations/gen001-material-only.json" }
+          - { slug: "hunger", name: "Hunger (accretion)", gen: "engine/data/ablations/gen004-accretion.json" }
+          - { slug: "roche", name: "Roche (strong king)", gen: "engine/data/ablations/gen004-strong-roche.json" }
+          - { slug: "undertow", name: "Undertow (tidal load)", gen: "engine/data/ablations/gen004-tidal.json" }
+          - { slug: "antigravity", name: "Anti-Gravity", gen: "engine/data/ablations/gen004-antigravity.json" }
+          - { slug: "equal-mass", name: "Equal Mass (N=B=R=Q=4.43)", gen: "engine/data/ablations/gen004-equal-mass.json" }
+          - { slug: "vacuum", name: "Vacuum (sigma = 0)", gen: "engine/data/ablations/gen004-vacuum.json" }
+          - { slug: "short-light", name: "Short-Sighted (c = 1)", gen: "engine/data/ablations/gen004-c1.json" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: kepler-train-beh, path: bin }
+      - run: |
+          chmod +x bin/kepler-train
+          printf 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - ; id "startpos";\n' > startpos.epd
+          bin/kepler-train selfplay \
+            --gen "${{ matrix.universe.gen }}" \
+            --openings startpos.epd \
+            --games ${{ inputs.games }} \
+            --depth ${{ inputs.depth }} \
+            --max-plies ${{ inputs.max_plies }} \
+            --explore-plies ${{ inputs.explore_plies }} \
+            --seed ${{ inputs.seed }} \
+            --threads $(nproc) \
+            --out "${{ matrix.universe.slug }}.jsonl"
+      - uses: actions/upload-artifact@v4
+        with: { name: "beh-${{ matrix.universe.slug }}", path: "${{ matrix.universe.slug }}.jsonl", retention-days: 7 }
+
+  reduce:
+    needs: play
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "beh-*", path: games, merge-multiple: true }
+      - run: |
+          python3 - <<'PY'
+          import json
+          from collections import Counter
+          from pathlib import Path
+
+          CENTER_SQS = {(3, 3), (3, 4), (4, 3), (4, 4)}
+          UNIVERSES = [
+              ("home", "Home (Gen 4)", "engine/data/generations/gen-004.json"),
+              ("material", "Material only", "engine/data/ablations/gen001-material-only.json"),
+              ("hunger", "Hunger (accretion)", "engine/data/ablations/gen004-accretion.json"),
+              ("roche", "Roche (strong king)", "engine/data/ablations/gen004-strong-roche.json"),
+              ("undertow", "Undertow (tidal load)", "engine/data/ablations/gen004-tidal.json"),
+              ("antigravity", "Anti-Gravity", "engine/data/ablations/gen004-antigravity.json"),
+              ("equal-mass", "Equal Mass (N=B=R=Q=4.43)", "engine/data/ablations/gen004-equal-mass.json"),
+              ("vacuum", "Vacuum (sigma = 0)", "engine/data/ablations/gen004-vacuum.json"),
+              ("short-light", "Short-Sighted (c = 1)", "engine/data/ablations/gen004-c1.json"),
+          ]
+
+          def parse_fen(fen):
+              b = [[None]*8 for _ in range(8)]
+              for r_idx, row in enumerate(fen.split()[0].split("/")):
+                  rank, f = 7 - r_idx, 0
+                  for ch in row:
+                      if ch.isdigit(): f += int(ch)
+                      else: b[rank][f] = ch; f += 1
+              return b
+
+          def apply_uci(b, uci):
+              fr, ff = int(uci[1]) - 1, ord(uci[0]) - ord("a")
+              tr, tf = int(uci[3]) - 1, ord(uci[2]) - ord("a")
+              p, cap = b[fr][ff], b[tr][tf]
+              promo = uci[4] if len(uci) == 5 else None
+              castle = None
+              if p in ("K", "k") and abs(tf - ff) == 2:
+                  if tf > ff: castle = "O-O"; b[fr][5], b[fr][7] = b[fr][7], None
+                  else: castle = "O-O-O"; b[fr][3], b[fr][0] = b[fr][0], None
+              if p in ("P", "p") and ff != tf and cap is None:
+                  b[fr][tf] = None
+              b[fr][ff] = None
+              b[tr][tf] = (promo.upper() if p.isupper() else promo.lower()) if promo else p
+              return p, castle
+
+          def analyze(path):
+              games = [json.loads(l) for l in path.read_text().splitlines() if l.strip()]
+              n = len(games)
+              sides = 2 * n
+              cs = ks = qs = c10 = c20 = c20g = devg = eqs = b40 = n40 = cm = dr = tp = 0
+              dev_sum = 0.0
+              cplies = []
+              fw, fb = Counter(), Counter()
+              for g in games:
+                  moves = g["moves"]
+                  tp += len(moves)
+                  if g.get("reason") == "checkmate": cm += 1
+                  if g.get("result") == "1/2-1/2": dr += 1
+                  if moves: fw[moves[0]] += 1
+                  if len(moves) >= 2: fb[moves[1]] += 1
+                  b = parse_fen(g["fen"])
+                  wc = bc = wq = bq = False
+                  for ply, uci in enumerate(moves, 1):
+                      p, castle = apply_uci(b, uci)
+                      if castle:
+                          if p == "K" and not wc: wc = True; cs += 1; cplies.append(ply); ks += castle == "O-O"; qs += castle == "O-O-O"
+                          elif p == "k" and not bc: bc = True; cs += 1; cplies.append(ply); ks += castle == "O-O"; qs += castle == "O-O-O"
+                      if ply <= 10:
+                          if p == "Q": wq = True
+                          elif p == "q": bq = True
+                      if ply == 10: c10 += sum(1 for r, f in CENTER_SQS if b[r][f] is not None)
+                      if ply == 20:
+                          c20g += 1; c20 += sum(1 for r, f in CENTER_SQS if b[r][f] is not None)
+                          hm = [(0,1,"N"),(0,6,"N"),(0,2,"B"),(0,5,"B"),(7,1,"n"),(7,6,"n"),(7,2,"b"),(7,5,"b")]
+                          dev_sum += (8 - sum(1 for r,f,ch in hm if b[r][f] == ch)) / 2.0
+                          devg += 1
+                      if ply == 40:
+                          for r in range(8):
+                              for f in range(8):
+                                  if b[r][f] in ("B","b"): b40 += 1
+                                  elif b[r][f] in ("N","n"): n40 += 1
+                  eqs += int(wq) + int(bq)
+              return {
+                  "games": n,
+                  "mean_plies": round(tp / n, 1),
+                  "checkmate_rate": round(cm / n, 4),
+                  "draw_rate": round(dr / n, 4),
+                  "castling_rate_per_side": round(cs / sides, 4),
+                  "castled_kingside": ks,
+                  "castled_queenside": qs,
+                  "mean_castle_ply": round(sum(cplies) / len(cplies), 1) if cplies else None,
+                  "center_pieces_ply10": round(c10 / n, 2),
+                  "center_pieces_ply20": round(c20 / max(c20g, 1), 2),
+                  "minors_developed_by_move10": round(dev_sum / max(devg, 1), 2),
+                  "early_queen_rate_per_side": round(eqs / sides, 4),
+                  "bishop_knight_ratio_ply40": round(b40 / max(n40, 1), 2),
+                  "top_white_first_moves": fw.most_common(5),
+                  "top_black_first_moves": fb.most_common(5),
+              }
+
+          rows = []
+          for slug, name, gen in UNIVERSES:
+              rows.append({"slug": slug, "name": name, "gen_file": gen, **analyze(Path("games") / f"{slug}.jsonl")})
+
+          out_name = "${{ inputs.name }}"
+          payload = {
+              "setup": {
+                  "opening": "startpos (no human opening book)",
+                  "games_per_universe": int("${{ inputs.games }}"),
+                  "depth": int("${{ inputs.depth }}"),
+                  "max_plies": int("${{ inputs.max_plies }}"),
+                  "explore_plies": int("${{ inputs.explore_plies }}"),
+                  "explore_margin_ku": 0.15,
+                  "seed": int("${{ inputs.seed }}"),
+                  "run": "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}",
+              },
+              "universes": rows,
+          }
+          Path("results").mkdir(exist_ok=True)
+          Path(f"results/{out_name}.json").write_text(json.dumps(payload, indent=2) + "\n")
+          lines = [
+              "# Behavioral Audit: Did Physics Accidentally Invent Chess?",
+              "",
+              f"Self-play from the starting position (zero opening book, {payload['setup']['games_per_universe']} games per universe at depth {payload['setup']['depth']}, first {payload['setup']['explore_plies']} plies randomized within `0.15 ku`, seed `{payload['setup']['seed']}`).",
+              "",
+              "| Universe | Castling % | O-O / O-O-O | Avg castle ply | Center @ m10 | Minors dev @ m10 (of 4) | Early Q % | B/N @ m20 | Draw % | Avg plies | Top 1st move |",
+              "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|",
+          ]
+          for r in rows:
+              top1 = f"`{r['top_white_first_moves'][0][0]}` ({r['top_white_first_moves'][0][1]})" if r["top_white_first_moves"] else "—"
+              cp = f"{r['mean_castle_ply']}" if r["mean_castle_ply"] is not None else "—"
+              lines.append(
+                  f"| {r['name']} | {r['castling_rate_per_side']*100:.1f}% | {r['castled_kingside']}/{r['castled_queenside']} "
+                  f"| {cp} | {r['center_pieces_ply20']:.2f} | {r['minors_developed_by_move10']:.2f} "
+                  f"| {r['early_queen_rate_per_side']*100:.1f}% | {r['bishop_knight_ratio_ply40']:.2f} "
+                  f"| {r['draw_rate']*100:.1f}% | {r['mean_plies']:.1f} | {top1} |"
+              )
+          lines.append("")
+          Path(f"results/{out_name}.md").write_text("\n".join(lines))
+          print("\n".join(lines))
+          PY
+          git config user.name "kepler-compute"
+          git config user.email "kepler-compute@users.noreply.github.com"
+          git add results && git commit -m "behavior ${{ inputs.name }}"
+          for i in 1 2 3 4 5 6 7 8; do
+            git pull --rebase -q && git push -q && break
+            echo "push rejected; retry $i"; sleep $((RANDOM % 20 + 5))
+          done
