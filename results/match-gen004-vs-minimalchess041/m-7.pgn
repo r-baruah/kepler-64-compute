@@ -1,0 +1,220 @@
+[Event "kepler-train match"]
+[Round "1"]
+[White "kepler"]
+[Black "minimalchess-0.4.1"]
+[Result "1-0"]
+[Termination "engine_error(black): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "r1bqkbnr/pppp1ppp/n3p3/8/8/N1P4N/PP1PPPPP/R1BQKB1R b KQkq - 0 1"]
+
+1-0
+
+[Event "kepler-train match"]
+[Round "2"]
+[White "minimalchess-0.4.1"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "engine_error(white): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "r1bqkbnr/pppp1ppp/n3p3/8/8/N1P4N/PP1PPPPP/R1BQKB1R b KQkq - 0 1"]
+
+0-1
+
+[Event "kepler-train match"]
+[Round "3"]
+[White "kepler"]
+[Black "minimalchess-0.4.1"]
+[Result "1-0"]
+[Termination "engine_error(black): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkbnr/2pppppp/p7/1p6/5P2/3P4/PPPBP1PP/RN1QKBNR b KQkq - 0 1"]
+
+1-0
+
+[Event "kepler-train match"]
+[Round "4"]
+[White "minimalchess-0.4.1"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "engine_error(white): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkbnr/2pppppp/p7/1p6/5P2/3P4/PPPBP1PP/RN1QKBNR b KQkq - 0 1"]
+
+0-1
+
+[Event "kepler-train match"]
+[Round "5"]
+[White "kepler"]
+[Black "minimalchess-0.4.1"]
+[Result "1-0"]
+[Termination "engine_error(black): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkb1r/1ppppppp/p6n/7Q/8/4P3/PPPP1PPP/RNB1KBNR w KQkq - 0 1"]
+
+1-0
+
+[Event "kepler-train match"]
+[Round "6"]
+[White "minimalchess-0.4.1"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "engine_error(white): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkb1r/1ppppppp/p6n/7Q/8/4P3/PPPP1PPP/RNB1KBNR w KQkq - 0 1"]
+
+0-1
+
+[Event "kepler-train match"]
+[Round "7"]
+[White "kepler"]
+[Black "minimalchess-0.4.1"]
+[Result "1-0"]
+[Termination "engine_error(black): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pp1p1ppp/4p3/2p5/8/N4N2/PPPPPPPP/R1BQKB1R w KQkq c6 0 1"]
+
+1-0
+
+[Event "kepler-train match"]
+[Round "8"]
+[White "minimalchess-0.4.1"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "engine_error(white): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pp1p1ppp/4p3/2p5/8/N4N2/PPPPPPPP/R1BQKB1R w KQkq c6 0 1"]
+
+0-1
+
+[Event "kepler-train match"]
+[Round "9"]
+[White "kepler"]
+[Black "minimalchess-0.4.1"]
+[Result "1-0"]
+[Termination "engine_error(black): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkb1r/1ppppp2/5npp/p7/2P4P/6PN/PP1PPP2/RNBQKB1R w KQkq - 0 1"]
+
+1-0
+
+[Event "kepler-train match"]
+[Round "10"]
+[White "minimalchess-0.4.1"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "engine_error(white): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkb1r/1ppppp2/5npp/p7/2P4P/6PN/PP1PPP2/RNBQKB1R w KQkq - 0 1"]
+
+0-1
+
+[Event "kepler-train match"]
+[Round "11"]
+[White "kepler"]
+[Black "minimalchess-0.4.1"]
+[Result "1-0"]
+[Termination "engine_error(black): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "r1bqkbnr/p1pppp1p/2n3p1/1p6/1P2P1P1/8/P1PP1P1P/RNBQKBNR w KQkq - 0 1"]
+
+1-0
+
+[Event "kepler-train match"]
+[Round "12"]
+[White "minimalchess-0.4.1"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "engine_error(white): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "r1bqkbnr/p1pppp1p/2n3p1/1p6/1P2P1P1/8/P1PP1P1P/RNBQKBNR w KQkq - 0 1"]
+
+0-1
+
+[Event "kepler-train match"]
+[Round "13"]
+[White "kepler"]
+[Black "minimalchess-0.4.1"]
+[Result "1-0"]
+[Termination "engine_error(black): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "r1bqkbnr/pp1p1ppp/n3p3/2p5/3P1P2/1P6/P1P1P1PP/RNBQKBNR w KQkq - 0 1"]
+
+1-0
+
+[Event "kepler-train match"]
+[Round "14"]
+[White "minimalchess-0.4.1"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "engine_error(white): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "r1bqkbnr/pp1p1ppp/n3p3/2p5/3P1P2/1P6/P1P1P1PP/RNBQKBNR w KQkq - 0 1"]
+
+0-1
+
+[Event "kepler-train match"]
+[Round "15"]
+[White "kepler"]
+[Black "minimalchess-0.4.1"]
+[Result "1-0"]
+[Termination "engine_error(black): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkbnr/p1ppp1pp/8/1p3p2/4P2P/5P2/PPPP2P1/RNBQKBNR b KQkq h3 0 1"]
+
+1-0
+
+[Event "kepler-train match"]
+[Round "16"]
+[White "minimalchess-0.4.1"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "engine_error(white): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkbnr/p1ppp1pp/8/1p3p2/4P2P/5P2/PPPP2P1/RNBQKBNR b KQkq h3 0 1"]
+
+0-1
+
+[Event "kepler-train match"]
+[Round "17"]
+[White "kepler"]
+[Black "minimalchess-0.4.1"]
+[Result "1-0"]
+[Termination "engine_error(black): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkb1r/1ppppppp/5n2/8/p7/3P1N1P/PPP1PPP1/RNBQKB1R w KQkq - 0 1"]
+
+1-0
+
+[Event "kepler-train match"]
+[Round "18"]
+[White "minimalchess-0.4.1"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "engine_error(white): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnbqkb1r/1ppppppp/5n2/8/p7/3P1N1P/PPP1PPP1/RNBQKB1R w KQkq - 0 1"]
+
+0-1
+
+[Event "kepler-train match"]
+[Round "19"]
+[White "kepler"]
+[Black "minimalchess-0.4.1"]
+[Result "1-0"]
+[Termination "engine_error(black): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnb1kbnr/ppqppppp/8/2p5/P7/7P/1PPPPPP1/RNBQKBNR w KQkq - 0 1"]
+
+1-0
+
+[Event "kepler-train match"]
+[Round "20"]
+[White "minimalchess-0.4.1"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "engine_error(white): uci handshake: engine exited"]
+[SetUp "1"]
+[FEN "rnb1kbnr/ppqppppp/8/2p5/P7/7P/1PPPPPP1/RNBQKBNR w KQkq - 0 1"]
+
+0-1
+

@@ -1,0 +1,232 @@
+{
+  "a": {
+    "args": [],
+    "cmd": "/home/runner/work/kepler-64-compute/kepler-64-compute/bin/kepler",
+    "name": "kepler",
+    "options": [
+      "Generation=/home/runner/work/kepler-64-compute/kepler-64-compute/engine/data/generations/gen-004.json",
+      "Hash=32"
+    ]
+  },
+  "adjudicate_sf": null,
+  "b": {
+    "args": [],
+    "cmd": "/home/runner/work/kepler-64-compute/kepler-64-compute/bin/minimalchess",
+    "name": "minimalchess-0.4.1",
+    "options": []
+  },
+  "elo": {
+    "estimate": 1199.8261952903777,
+    "games": 20,
+    "hi95": 1199.8261952903777,
+    "lo95": 1199.8261952903777,
+    "reliable": false,
+    "score": 1.0
+  },
+  "finished": "2026-12-18T16:31:02Z",
+  "games": [
+    {
+      "black": "minimalchess-0.4.1",
+      "moves_uci": [],
+      "opening": "r1bqkbnr/pppp1ppp/n3p3/8/8/N1P4N/PP1PPPPP/R1BQKB1R b KQkq -",
+      "plies": 0,
+      "reason": "engine_error(black): uci handshake: engine exited",
+      "result": "1-0",
+      "white": "kepler"
+    },
+    {
+      "black": "kepler",
+      "moves_uci": [],
+      "opening": "r1bqkbnr/pppp1ppp/n3p3/8/8/N1P4N/PP1PPPPP/R1BQKB1R b KQkq -",
+      "plies": 0,
+      "reason": "engine_error(white): uci handshake: engine exited",
+      "result": "0-1",
+      "white": "minimalchess-0.4.1"
+    },
+    {
+      "black": "minimalchess-0.4.1",
+      "moves_uci": [],
+      "opening": "rnbqkbnr/2pppppp/p7/1p6/5P2/3P4/PPPBP1PP/RN1QKBNR b KQkq -",
+      "plies": 0,
+      "reason": "engine_error(black): uci handshake: engine exited",
+      "result": "1-0",
+      "white": "kepler"
+    },
+    {
+      "black": "kepler",
+      "moves_uci": [],
+      "opening": "rnbqkbnr/2pppppp/p7/1p6/5P2/3P4/PPPBP1PP/RN1QKBNR b KQkq -",
+      "plies": 0,
+      "reason": "engine_error(white): uci handshake: engine exited",
+      "result": "0-1",
+      "white": "minimalchess-0.4.1"
+    },
+    {
+      "black": "minimalchess-0.4.1",
+      "moves_uci": [],
+      "opening": "rnbqkb1r/1ppppppp/p6n/7Q/8/4P3/PPPP1PPP/RNB1KBNR w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(black): uci handshake: engine exited",
+      "result": "1-0",
+      "white": "kepler"
+    },
+    {
+      "black": "kepler",
+      "moves_uci": [],
+      "opening": "rnbqkb1r/1ppppppp/p6n/7Q/8/4P3/PPPP1PPP/RNB1KBNR w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(white): uci handshake: engine exited",
+      "result": "0-1",
+      "white": "minimalchess-0.4.1"
+    },
+    {
+      "black": "minimalchess-0.4.1",
+      "moves_uci": [],
+      "opening": "rnbqkbnr/pp1p1ppp/4p3/2p5/8/N4N2/PPPPPPPP/R1BQKB1R w KQkq c6",
+      "plies": 0,
+      "reason": "engine_error(black): uci handshake: engine exited",
+      "result": "1-0",
+      "white": "kepler"
+    },
+    {
+      "black": "kepler",
+      "moves_uci": [],
+      "opening": "rnbqkbnr/pp1p1ppp/4p3/2p5/8/N4N2/PPPPPPPP/R1BQKB1R w KQkq c6",
+      "plies": 0,
+      "reason": "engine_error(white): uci handshake: engine exited",
+      "result": "0-1",
+      "white": "minimalchess-0.4.1"
+    },
+    {
+      "black": "minimalchess-0.4.1",
+      "moves_uci": [],
+      "opening": "rnbqkb1r/1ppppp2/5npp/p7/2P4P/6PN/PP1PPP2/RNBQKB1R w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(black): uci handshake: engine exited",
+      "result": "1-0",
+      "white": "kepler"
+    },
+    {
+      "black": "kepler",
+      "moves_uci": [],
+      "opening": "rnbqkb1r/1ppppp2/5npp/p7/2P4P/6PN/PP1PPP2/RNBQKB1R w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(white): uci handshake: engine exited",
+      "result": "0-1",
+      "white": "minimalchess-0.4.1"
+    },
+    {
+      "black": "minimalchess-0.4.1",
+      "moves_uci": [],
+      "opening": "r1bqkbnr/p1pppp1p/2n3p1/1p6/1P2P1P1/8/P1PP1P1P/RNBQKBNR w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(black): uci handshake: engine exited",
+      "result": "1-0",
+      "white": "kepler"
+    },
+    {
+      "black": "kepler",
+      "moves_uci": [],
+      "opening": "r1bqkbnr/p1pppp1p/2n3p1/1p6/1P2P1P1/8/P1PP1P1P/RNBQKBNR w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(white): uci handshake: engine exited",
+      "result": "0-1",
+      "white": "minimalchess-0.4.1"
+    },
+    {
+      "black": "minimalchess-0.4.1",
+      "moves_uci": [],
+      "opening": "r1bqkbnr/pp1p1ppp/n3p3/2p5/3P1P2/1P6/P1P1P1PP/RNBQKBNR w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(black): uci handshake: engine exited",
+      "result": "1-0",
+      "white": "kepler"
+    },
+    {
+      "black": "kepler",
+      "moves_uci": [],
+      "opening": "r1bqkbnr/pp1p1ppp/n3p3/2p5/3P1P2/1P6/P1P1P1PP/RNBQKBNR w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(white): uci handshake: engine exited",
+      "result": "0-1",
+      "white": "minimalchess-0.4.1"
+    },
+    {
+      "black": "minimalchess-0.4.1",
+      "moves_uci": [],
+      "opening": "rnbqkbnr/p1ppp1pp/8/1p3p2/4P2P/5P2/PPPP2P1/RNBQKBNR b KQkq h3",
+      "plies": 0,
+      "reason": "engine_error(black): uci handshake: engine exited",
+      "result": "1-0",
+      "white": "kepler"
+    },
+    {
+      "black": "kepler",
+      "moves_uci": [],
+      "opening": "rnbqkbnr/p1ppp1pp/8/1p3p2/4P2P/5P2/PPPP2P1/RNBQKBNR b KQkq h3",
+      "plies": 0,
+      "reason": "engine_error(white): uci handshake: engine exited",
+      "result": "0-1",
+      "white": "minimalchess-0.4.1"
+    },
+    {
+      "black": "minimalchess-0.4.1",
+      "moves_uci": [],
+      "opening": "rnbqkb1r/1ppppppp/5n2/8/p7/3P1N1P/PPP1PPP1/RNBQKB1R w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(black): uci handshake: engine exited",
+      "result": "1-0",
+      "white": "kepler"
+    },
+    {
+      "black": "kepler",
+      "moves_uci": [],
+      "opening": "rnbqkb1r/1ppppppp/5n2/8/p7/3P1N1P/PPP1PPP1/RNBQKB1R w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(white): uci handshake: engine exited",
+      "result": "0-1",
+      "white": "minimalchess-0.4.1"
+    },
+    {
+      "black": "minimalchess-0.4.1",
+      "moves_uci": [],
+      "opening": "rnb1kbnr/ppqppppp/8/2p5/P7/7P/1PPPPPP1/RNBQKBNR w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(black): uci handshake: engine exited",
+      "result": "1-0",
+      "white": "kepler"
+    },
+    {
+      "black": "kepler",
+      "moves_uci": [],
+      "opening": "rnb1kbnr/ppqppppp/8/2p5/P7/7P/1PPPPPP1/RNBQKBNR w KQkq -",
+      "plies": 0,
+      "reason": "engine_error(white): uci handshake: engine exited",
+      "result": "0-1",
+      "white": "minimalchess-0.4.1"
+    }
+  ],
+  "limits": {
+    "base_ms": 30000,
+    "inc_ms": 300,
+    "type": "tc"
+  },
+  "max_plies": 400,
+  "pentanomial": [
+    0,
+    0,
+    0,
+    0,
+    10
+  ],
+  "reasons": {
+    "engine_error(black)": 10,
+    "engine_error(white)": 10
+  },
+  "score": {
+    "a_d": 0,
+    "a_l": 0,
+    "a_w": 20
+  },
+  "started": "2026-12-18T16:30:58Z"
+}
