@@ -1,0 +1,32 @@
+{
+  "name": "gen004-vs-simbelmyne100",
+  "gen": "engine/data/generations/gen-004.json",
+  "opponent": "Simbelmyne v1.0.0 (full strength, Rust PeSTO tapered PSTs, sroelants/simbelmyne v1.0.0)",
+  "tc": "30+0.3",
+  "deterministic": false,
+  "run": "https://github.com/r-baruah/kepler-64-compute/actions/runs/50339449464",
+  "games": 200,
+  "w": 122,
+  "d": 15,
+  "l": 63,
+  "score": 0.6475,
+  "elo_diff": 105.6,
+  "elo_diff_lo95": 59.0,
+  "elo_diff_hi95": 156.3,
+  "shards": 10,
+  "reasons": {
+    "checkmate": 153,
+    "threefold_repetition": 9,
+    "illegal_move: c7c8Q": 4,
+    "illegal_move: h7h8Q": 8,
+    "fifty_move_rule": 4,
+    "illegal_move: a7a8Q": 3,
+    "illegal_move: g7g8Q": 5,
+    "illegal_move: b7b8Q": 2,
+    "illegal_move: d7d8Q": 3,
+    "illegal_move: e7e8Q": 1,
+    "illegal_move: f7f8Q": 5,
+    "illegal_move: h7h8N": 1,
+    "insufficient_material": 2
+  }
+}
