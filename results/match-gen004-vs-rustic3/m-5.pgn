@@ -1,0 +1,415 @@
+[Event "kepler-train match"]
+[Round "1"]
+[White "kepler"]
+[Black "rustic-alpha-3.0.0"]
+[Result "1/2-1/2"]
+[Termination "fifty_move_rule"]
+[SetUp "1"]
+[FEN "rnbqkbnr/2pppppp/8/pp6/5PP1/8/PPPPP2P/RNBQKBNR w KQkq b6 0 1"]
+
+1. d4 e6 2. Nf3 Bb7 3. g5 b4 4. Rg1 Bxf3 5. exf3 d5 6. a3 bxa3 7. Nxa3 h6 8.
+Qe2 hxg5 9. Rxg5 Be7 10. Rxg7 Bf6 11. Rg4 Bxd4 12. f5 Qf6 13. fxe6 fxe6 14. Nb5
+Be5 15. f4 Bd6 16. Nxd6+ cxd6 17. Qb5+ Nd7 18. Rxa5 Rxa5 19. Qxa5 Qd4 20. Qa3
+Qe4+ 21. Kd1 Qh1 22. Qa6 Qf3+ 23. Qe2 Qe4 24. Qxe4 dxe4 25. Rg3 Ngf6 26. Bh3
+Kf7 27. Bd2 d5 28. Kc1 Rh4 29. b4 d4 30. f5 exf5 31. Bxf5 e3 32. Be1 Rf4 33.
+Rg5 Rf1 34. Kd1 Ne5 35. h4 Rh1 36. c3 d3 37. Bxd3 Nxd3 38. Ke2 Nxe1 39. Kxe3
+Rxh4 40. Ke2 Re4+ 41. Kd1 Nf3 42. Ra5 Re3 43. Ra7+ Ke6 44. Ra6+ Kf5 45. Rc6 Nd5
+46. Kc2 Re2+ 47. Kb3 Nd2+ 48. Ka4 Re6 49. Rc5 Ra6+ 50. Kb5 Rb6+ 51. Ka4 Ke5 52.
+Rc8 Rxb4+ 53. cxb4 Nb6+ 54. Kb5 Nxc8 55. Kc5 Ne4+ 56. Kc6 Ne7+ 57. Kd7 Nd5 58.
+b5 Nef6+ 59. Kc6 Nb4+ 60. Kc5 Nc2 61. b6 Nd4 62. Kb4 Nd7 63. b7 Nc6+ 64. Kc4
+Ndb8 65. Kd3 Kd5 66. Ke2 Kd4 67. Kf3 Na5 68. Kf2 Ke4 69. Ke1 Kd3 70. Kf2 Nc4
+71. Kf3 Nd6 72. Kf4 Kd4 73. Kg4 Ke5 74. Kf3 Nc4 75. Ke2 Kd4 76. Kf3 Nd2+ 77.
+Kg4 Ke5 78. Kg5 Ne4+ 79. Kh5 Kf5 80. Kh6 Nd6 81. Kh5 Nc4 82. Kh4 Nb2 83. Kg3
+Nd3 84. Kf3 Ke5 85. Ke2 Kd4 86. Kd2 Ne5 87. Ke2 Nf7 88. Kf3 Ne5+ 89. Ke2 Kc3
+90. Kf1 Kd2 91. Kg2 Ke3 92. Kg3 Ke4 93. Kh2 Kf3 94. Kg1 Nec6 95. Kf1 Ke3 96.
+Kg2 Nd4 97. Kh3 Kf4 98. Kg2 Ke5 99. Kf2 Ke4 100. Ke1 Ke3 101. Kd1 Kd3 102. Ke1
+Nf3+ 103. Kf2 Nd2 104. Kg3 Ke4 105. Kf2 Nc4 106. Ke2 Nd6 107. Kd2 Kd4 108. Ke2
+Ne4 109. Kf3 Nc5 110. Kf2 Nd3+ 111. Kg2 Ne5 112. Kg3 Nc4 113. Kf3 1/2-1/2
+
+[Event "kepler-train match"]
+[Round "2"]
+[White "rustic-alpha-3.0.0"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/2pppppp/8/pp6/5PP1/8/PPPPP2P/RNBQKBNR w KQkq b6 0 1"]
+
+1. e3 Bb7 2. Nf3 b4 3. d4 e6 4. Bb5 Qf6 5. O-O h5 6. gxh5 Rxh5 7. Bd3 Be7 8.
+Bd2 a4 9. c3 Nc6 10. b3 a3 11. cxb4 Nxb4 12. Bxb4 Bxb4 13. Qe2 Qh6 14. Ne5 Rh3
+15. Nd2 f6 16. Nef3 Qh5 17. Ne4 Ra5 18. Qg2 Ne7 19. Rad1 Nf5 20. Ng3 Rxg3 21.
+hxg3 Nxe3 22. g4 Qh6 23. Qg3 Nxd1 24. Rxd1 Bd6 25. Kf1 Bxf4 26. Qg2 Bc1 27. Qg3
+Qe3 28. Be2 Be4 29. Qf2 Rd5 30. Qxe3 Bxe3 31. Re1 Bxd4 32. Nd2 Bh7 33. Nf3 Bc3
+34. Rc1 Rc5 35. Bb5 Bb4 36. Rxc5 Bxc5 37. Ne1 Bb1 38. Nd3 c6 39. Nxc5 cxb5 40.
+Na6 Bxa2 41. Nc7+ Ke7 42. Nxb5 Bxb3 43. Nxa3 Bd1 44. Nc4 Bxg4 45. Ne3 Bh3+ 46.
+Ke2 Kd6 47. Kf2 e5 48. Kg3 Be6 49. Kf3 Kc5 50. Nf1 Kd4 51. Kf2 e4 52. Kg1 f5
+53. Nd2 Kd3 54. Nb1 e3 55. Na3 f4 56. Kg2 Ke2 57. Kh2 f3 58. Nc2 f2 59. Nd4+
+Kd3 60. Nxe6 f1=Q 61. Nc5+ Kc4 62. Nxd7 e2 63. Ne5+ Kc3 64. Nd3 Kxd3 65. Kg3
+e1=Q+ 66. Kg4 Qg2+ 67. Kf4 Qee4# 0-1
+
+[Event "kepler-train match"]
+[Round "3"]
+[White "kepler"]
+[Black "rustic-alpha-3.0.0"]
+[Result "1-0"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/1pp1p1pp/5p2/p2p4/5P2/PP3N2/2PPP1PP/RNBQKB1R b KQkq - 0 1"]
+
+1... e5 2. e3 e4 3. Nd4 f5 4. Nc3 c5 5. Ndb5 Be6 6. d4 Nf6 7. dxc5 Bxc5 8. Nd4
+Bd7 9. Nde2 Bc8 10. Na4 Ba7 11. Nec3 O-O 12. Nb5 Nc6 13. Nxa7 Rxa7 14. h4 Be6
+15. Bb2 Qd6 16. Rh3 Raa8 17. c4 Rad8 18. c5 Qe7 19. Rc1 Qc7 20. Qd2 Nd7 21. Be2
+Rde8 22. Bh5 g6 23. Bd1 Re7 24. h5 Kf7 25. b4 axb4 26. hxg6+ hxg6 27. axb4 Ncb8
+28. b5 Nf6 29. Be5 Qd8 30. Bd6 Kg8 31. Bxe7 Qxe7 32. Kf2 Qd7 33. Rb1 Qg7 34.
+Rb2 g5 35. fxg5 Qxg5 36. Kf1 Qg6 37. Qc3 f4 38. exf4 Bxh3 39. gxh3 Qf5 40. Rf2
+Rd8 41. c6 bxc6 42. Rg2+ Kf7 43. bxc6 Rc8 44. Bg4 Nxg4 45. Rxg4 Qf6 46. Qxf6+
+Kxf6 47. Nb6 Rxc6 48. Nxd5+ Ke6 49. Ne3 Rc1+ 50. Ke2 Nd7 51. Kd2 Rh1 52. Rh4
+Nf6 53. Ke2 Rh2+ 54. Kd1 Rh1+ 55. Kd2 Rh2+ 56. Kc3 Re2 57. Ng4 Kf5 58. Nxf6
+Kxf6 59. Rh7 Kf5 60. Rf7+ Kg6 61. Rf8 Re1 62. Kd4 Re2 63. Ke5 Kg7 64. Ra8 e3
+65. Ra3 Re1 66. Rc3 e2 67. Re3 Kg6 68. Re4 Kg7 69. f5 Kg8 70. Kf6 Kf8 71. Rb4
+Ke8 72. Rb2 Kd7 73. Rd2+ Kc7 74. Ke6 Rh1 75. Rxe2 Rxh3 76. f6 Rh6 77. Ke7 Kc6
+78. f7 Rh8 79. f8=Q Rxf8 80. Kxf8 Kc5 81. Ke7 Kd4 82. Kd6 Kd3 83. Re1 Kd2 84.
+Re4 Kd3 85. Kd5 Kc3 86. Kc5 Kd3 87. Re5 Kc3 88. Rd5 Kc2 89. Kc4 Kb2 90. Rd2+
+Kc1 91. Kc3 Kb1 92. Rd4 Ka2 93. Rd1 Ka3 94. Ra1# 1-0
+
+[Event "kepler-train match"]
+[Round "4"]
+[White "rustic-alpha-3.0.0"]
+[Black "kepler"]
+[Result "1/2-1/2"]
+[Termination "insufficient_material"]
+[SetUp "1"]
+[FEN "rnbqkbnr/1pp1p1pp/5p2/p2p4/5P2/PP3N2/2PPP1PP/RNBQKB1R b KQkq - 0 1"]
+
+1... Qd6 2. d4 g6 3. e3 Nh6 4. Bb5+ Bd7 5. c4 Bxb5 6. cxb5 Nd7 7. O-O Nf7 8.
+Bd2 e6 9. b4 axb4 10. Bxb4 Qb6 11. Nc3 Bxb4 12. axb4 Rxa1 13. Qxa1 Ke7 14. Qa5
+Qd6 15. Re1 g5 16. fxg5 Nxg5 17. Nxg5 fxg5 18. Qa3 Nf6 19. Na4 Ng4 20. g3 Rf8
+21. Qc3 Rf2 22. Nc5 Rxh2 23. e4 b6 24. Qf3 h5 25. exd5 Rf2 26. Qxf2 Nxf2 27.
+Rxe6+ Qxe6 28. Nxe6 Ne4 29. Nxc7 Nxg3 30. Kf2 Nf5 31. Na8 Nxd4 32. Ke3 Nc2+ 33.
+Ke4 h4 34. Nxb6 h3 35. Kf3 g4+ 36. Kg3 Nxb4 37. Nc4 Nxd5 38. b6 Kd8 39. Ne5
+Nxb6 40. Nxg4 Ke7 41. Ne3 Kf6 42. Kxh3 Nc4 43. Nxc4 1/2-1/2
+
+[Event "kepler-train match"]
+[Round "5"]
+[White "kepler"]
+[Black "rustic-alpha-3.0.0"]
+[Result "1-0"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqk1nr/pppppp1p/6pb/8/8/5PP1/PPPPP2P/RNBQKBNR w KQkq - 0 1"]
+
+1. d4 Bxc1 2. Qxc1 d5 3. Nc3 e6 4. Qf4 g5 5. Qd2 c6 6. Rd1 f5 7. h4 gxh4 8.
+Rxh4 Qb6 9. b3 Nf6 10. e4 fxe4 11. fxe4 Nxe4 12. Nxe4 dxe4 13. Ne2 Nd7 14. Rxe4
+Nf6 15. Re5 Bd7 16. Bh3 Kf7 17. Kf2 Rag8 18. Qe3 Re8 19. Nf4 Qa6 20. a4 Nd5 21.
+Qf3 Nxf4 22. Rde1 Kg7 23. gxf4 Qb6 24. Rg1+ Kf8 25. Qc3 Kf7 26. Qc4 h5 27. Rf5+
+Ke7 28. a5 Qc7 29. Rg7+ Kd8 30. Rff7 Kc8 31. d5 Qxa5 32. Rxd7 Qd2+ 33. Kf3 Qd1+
+34. Qe2 Qxe2+ 35. Kxe2 cxd5 36. Rc7+ Kb8 37. Rxb7+ Ka8 38. Rxa7+ Kb8 39. Rab7+
+Ka8 40. c4 Rhf8 41. cxd5 Rxf4 42. d6 Re4+ 43. Kd3 Rd8 44. Kxe4 Rxd6 45. Rbf7
+Rb6 46. Bg2 Rb7 47. Rxb7 h4 48. Ke5 h3 49. Rg8# 1-0
+
+[Event "kepler-train match"]
+[Round "6"]
+[White "rustic-alpha-3.0.0"]
+[Black "kepler"]
+[Result "1-0"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqk1nr/pppppp1p/6pb/8/8/5PP1/PPPPP2P/RNBQKBNR w KQkq - 0 1"]
+
+1. d4 Bg7 2. e4 d5 3. e5 f6 4. f4 Qd7 5. Nf3 b6 6. Be2 Nh6 7. c4 dxc4 8. Bxc4
+Qc6 9. b3 b5 10. Be2 fxe5 11. fxe5 O-O 12. Ba3 Ng4 13. Qc1 b4 14. Qxc6 Nxc6 15.
+Bc1 Be6 16. h3 Bd5 17. O-O Rxf3 18. Bxf3 Bxf3 19. hxg4 Nxd4 20. Bf4 g5 21. Bxg5
+Bxe5 22. Bf4 Ne2+ 23. Kf2 Bxa1 24. Kxf3 Nxf4 25. gxf4 Rd8 26. f5 Bg7 27. Re1
+Rd3+ 28. Kf4 Kf7 29. g5 h6 30. g6+ Ke8 31. Ke4 Rd6 32. Kf4 Kd7 33. Kg4 c6 34.
+Rf1 Rd3 35. Kh5 Rg3 36. Rd1+ Kc7 37. Rf1 Rg2 38. a3 Rg3 39. axb4 Rh3+ 40. Kg4
+Rxb3 41. Re1 Rxb4+ 42. Kf3 Kd6 43. Nd2 Be5 44. Re4 Rxe4 45. Nxe4+ Kc7 46. f6
+exf6 47. g7 f5 48. g8=Q fxe4+ 49. Kxe4 Bd6 50. Qf7+ Kb6 51. Qb3+ Kc7 52. Qe3
+Kb7 53. Qxh6 Bc7 54. Qf6 Bb6 55. Qc3 Bc7 56. Qg7 Kb8 57. Kd4 Bb6+ 58. Ke5 Bc7+
+59. Ke6 Kb7 60. Kd7 Bb6 61. Qc3 c5 62. Qf3+ Ka6 63. Kc6 c4 64. Qa3+ Ba5 65. Qa1
+c3 66. Qf1# 1-0
+
+[Event "kepler-train match"]
+[Round "7"]
+[White "kepler"]
+[Black "rustic-alpha-3.0.0"]
+[Result "1-0"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pppppp2/8/6pp/8/2N3P1/PPPPPP1P/1RBQKBNR b Kkq - 0 1"]
+
+1... d5 2. d4 e6 3. Qd3 Nc6 4. a3 Bg7 5. h4 gxh4 6. Rxh4 Bf6 7. Rf4 Kf8 8. Nf3
+Nce7 9. Ne5 Bxe5 10. dxe5 Nc6 11. Ra4 Nxe5 12. Qd4 f6 13. Rxa7 Rxa7 14. Qxa7
+Nc6 15. Qc5+ Qd6 16. Qxd6+ cxd6 17. e4 dxe4 18. Nxe4 d5 19. Nd6 Nge7 20. b4 h4
+21. Nxc8 Nxc8 22. b5 Nd4 23. Bb2 h3 24. Kd2 h2 25. Bg2 Nxb5 26. a4 Nbd6 27.
+Bxf6 Rh6 28. Bd4 Nc4+ 29. Kd3 N8d6 30. Bh1 Kg8 31. Re1 Nf5 32. Bc3 Nb6 33. a5
+Nc4 34. Ra1 Ncd6 35. Be5 Rg6 36. a6 bxa6 37. Rxa6 Nc4 38. Ba1 Rh6 39. Ke2 Kf8
+40. Bc3 Ke8 41. Ra8+ Kd7 42. Kd3 Kc7 43. Ra4 Nfd6 44. Bg7 Rh7 45. Bf6 Kc6 46.
+Ke2 Kc5 47. Ra6 e5 48. Bg5 d4 49. Ra1 e4 50. Ra8 Kd5 51. Bf4 Nb7 52. Ra7 Nca5
+53. g4 Nc6 54. Ra8 Nc5 55. Bg3 Ne5 56. Rd8+ Ned7 57. g5 Ne6 58. g6 Rg7 59. Rh8
+Rxg6 60. Bxh2 Nec5 61. Bg3 Ra6 62. Kd2 Nf6 63. Bg2 Ra1 64. Rh6 Rg1 65. Rxf6
+Rxg2 66. Ke2 Rg1 67. Rd6+ Kc4 68. Be5 d3+ 69. cxd3+ exd3+ 70. Kf3 Re1 71. Rd4+
+Kb5 72. Bd6 Rd1 73. Be7 Ne6 74. Rd6 Ng7 75. Bf8 Ne8 76. Rd4 Nc7 77. Rb4+ Kc6
+78. Rc4+ Kb7 79. Ke3 Nd5+ 80. Kd4 Nc7 81. Bb4 Kb6 82. f3 Ne6+ 83. Kd5 Kb5 84.
+Bc3 Rc1 85. Rc8 Ng5 86. Rb8+ Ka6 87. Bd2 Nxf3 88. Bxc1 d2 89. Bxd2 Nxd2 90. Rb2
+Nf3 91. Rg2 Nh4 92. Rg3 Nf5 93. Rg6+ Kb5 94. Rg5 Nh6 95. Ke6+ Kc4 96. Rg6 Nf7
+97. Rg4+ Kd3 98. Kxf7 Ke3 99. Ke6 Kf3 100. Rd4 Ke3 101. Ke5 Kf3 102. Kf5 Ke3
+103. Rd8 Kf3 104. Rd6 Ke3 105. Ke5 Ke2 106. Kf4 Kf2 107. Rd2+ Ke1 108. Ke3 Kf1
+109. Kf3 Ke1 110. Rd3 Kf1 111. Rd1# 1-0
+
+[Event "kepler-train match"]
+[Round "8"]
+[White "rustic-alpha-3.0.0"]
+[Black "kepler"]
+[Result "1-0"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pppppp2/8/6pp/8/2N3P1/PPPPPP1P/1RBQKBNR b Kkq - 0 1"]
+
+1... e6 2. e3 Qf6 3. Be2 h4 4. gxh4 Rxh4 5. Nf3 Rh6 6. Rg1 Rh5 7. h4 g4 8. Rxg4
+Nh6 9. Ra4 Nf5 10. Nb5 Bd6 11. Rxa7 Rxa7 12. Nxa7 Kd8 13. d4 Nxh4 14. e4 Ng2+
+15. Kd2 Nf4 16. e5 Bb4+ 17. c3 Qg6 18. Qg1 Be7 19. Qxg6 fxg6 20. Bd1 Nc6 21.
+Kc2 Nxa7 22. Bxf4 b6 23. Be2 Bb7 24. Nd2 Rf5 25. Be3 g5 26. Rg1 Bd5 27. c4 Bb7
+28. Kc3 Nc6 29. a3 Na7 30. Bd3 Rf8 31. Be4 Nc6 32. f3 Rg8 33. f4 g4 34. d5 Na5
+35. b4 Nxc4 36. Kxc4 Kc8 37. Nf3 exd5+ 38. Bxd5 Bxd5+ 39. Kxd5 Kb7 40. Ng5 Ra8
+41. Bc1 c5 42. bxc5 Bxc5 43. Rxg4 Ra5 44. Kc4 Bxa3 45. Bxa3 Rxa3 46. Ne4 Rf3
+47. f5 Kc7 48. f6 Kc6 49. Rg6 Rf4 50. f7+ d6 51. Rxd6+ Kb7 52. Rf6 Rxe4+ 53.
+Kd5 Re2 54. f8=Q Rd2+ 55. Ke4 Re2+ 56. Kf3 Rh2 57. Qb4 Rh3+ 58. Kg2 Rd3 59.
+Qxb6+ Kc8 60. Rf8+ Kd7 61. Rd8+ Ke7 62. Qf6# 1-0
+
+[Event "kepler-train match"]
+[Round "9"]
+[White "kepler"]
+[Black "rustic-alpha-3.0.0"]
+[Result "1/2-1/2"]
+[Termination "fifty_move_rule"]
+[SetUp "1"]
+[FEN "r1bqkbnr/p1p1pppp/2np4/1p6/8/P4PP1/1PPPP2P/RNBQKBNR w KQkq - 0 1"]
+
+1. d4 e5 2. d5 Nb8 3. e4 Bd7 4. h4 Be7 5. h5 Nf6 6. Nc3 a6 7. Qe2 c6 8. Be3
+cxd5 9. exd5 g6 10. hxg6 fxg6 11. Rd1 O-O 12. Bh6 Re8 13. Qf2 Qc7 14. Rh4 Qc8
+15. Nh3 e4 16. Qd4 exf3 17. Kf2 Bf5 18. Ng5 Bxc2 19. Re1 Qc5 20. Nxf3 Nbd7 21.
+Bh3 Bf5 22. Bxf5 gxf5 23. Kf1 Qxd4 24. Nxd4 Ne4 25. Rf4 Nxg3+ 26. Kf2 Nh5 27.
+Rg1+ Kh8 28. Nxf5 Ne5 29. Kf1 Bf8 30. Bg5 h6 31. Rh4 Ng7 32. Nxd6 Bxd6 33.
+Rxh6+ Kg8 34. Rxd6 Nc4 35. Rh6 Nf5 36. Rc6 Rec8 37. Rf6 Ng7 38. Rf2 Rf8 39. Bf6
+Ra7 40. Rg6 Kh7 41. Rg5 Nxb2 42. Nxb5 Raf7 43. Rxg7+ Rxg7 44. Bxg7 Rxf2+ 45.
+Kxf2 Kxg7 46. Nc7 Kf6 47. Nxa6 Ke5 48. Nb4 Nd1+ 49. Kf3 Nc3 50. Ke3 Nb1 51. a4
+Nc3 52. Nd3+ Kxd5 53. a5 Kc6 54. Ne5+ Kb5 55. Kd3 Kxa5 56. Ke3 Ka4 57. Kf2 Ka3
+58. Nc6 Ka2 59. Nd4 Ka1 60. Ke3 Kb1 61. Ne6 Ka1 62. Kd4 Kb1 63. Kd3 Ka1 64. Nd4
+Kb1 65. Nf3 Ka1 66. Ne5 Kb1 67. Nc4 Ka1 68. Kd4 Kb1 69. Ke5 Ka1 70. Kf4 Kb1 71.
+Kf3 Ka1 72. Ne5 Kb1 73. Ke3 Ka1 74. Kd4 Kb1 75. Kc4 Ka1 76. Nd3 Kb1 77. Ne5 Ka1
+78. Nc6 Kb1 79. Nd4 Ka1 80. Nf5 Kb1 81. Kd3 Ka1 82. Kc2 Ka2 83. Kd3 Ka1 84. Nd4
+Kb1 85. Kc4 Ka1 86. Kc5 Kb1 87. Kb6 Ka1 88. Kc6 Kb1 89. Kd7 Ka1 90. Nf5 Kb1 91.
+Kd6 Ka1 92. Ke6 Kb1 93. Nd6 Ka1 94. Nc4 Kb1 95. Ne5 Ka1 96. Nd3 Kb1 97. Nf4 Ka1
+98. Ke5 Kb1 99. Ne6 Ka1 100. Kf6 Kb1 101. Ke5 Ka1 102. Kd4 Kb1 103. Kc5 Ka1
+104. Kc4 Kb1 105. Kd4 Ka1 1/2-1/2
+
+[Event "kepler-train match"]
+[Round "10"]
+[White "rustic-alpha-3.0.0"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "r1bqkbnr/p1p1pppp/2np4/1p6/8/P4PP1/1PPPP2P/RNBQKBNR w KQkq - 0 1"]
+
+1. e4 a6 2. d4 d5 3. Be3 g6 4. exd5 Qxd5 5. Nc3 Qe6 6. Kf2 Qd7 7. d5 Nd8 8. Qd4
+f6 9. Qe4 f5 10. Qd4 Nf6 11. Bf4 Ne6 12. Qe5 Nxf4 13. gxf4 Bg7 14. Kg2 O-O 15.
+Re1 Ne4 16. Qe6+ Qxe6 17. dxe6 Nxc3 18. bxc3 Bxc3 19. Re2 Rf6 20. a4 bxa4 21.
+Re3 Bd2 22. Ra3 Bxf4 23. Rxa4 Be5 24. Ra5 Bc3 25. Rc5 Bb4 26. Rxc7 Bxe6 27. c3
+Bd6 28. Rc6 Rff8 29. Rxa6 Bd5 30. Bd3 Rxa6 31. Bxa6 Ra8 32. Bd3 Ra1 33. c4 Bc6
+34. h4 Bc5 35. Be2 Re1 36. Bf1 Rd1 37. Be2 Rd4 38. Kg3 Rd2 39. Bf1 Bf2+ 40. Kf4
+Rd4+ 41. Ke5 Rd1 42. Ne2 Bxf3 43. Bg2 Bxe2 44. Rxd1 Bxd1 45. Bd5+ Kf8 46. Kf4
+Bxh4 47. c5 Bf2 48. c6 Bb6 49. Ke5 Bg4 50. Be6 h5 51. Kf4 Bc7+ 52. Kg5 Kg7 53.
+Bd7 Bg3 54. Be8 e5 55. Bxg6 Bf4+ 56. Kh4 Kxg6 57. c7 Be3 58. Kg3 f4+ 59. Kh2 e4
+60. Kg2 f3+ 61. Kg3 f2 62. c8=Q Bxc8 63. Kg2 Bh3+ 64. Kxh3 f1=Q+ 65. Kg3 Bf4+
+66. Kh4 Qh1# 0-1
+
+[Event "kepler-train match"]
+[Round "11"]
+[White "kepler"]
+[Black "rustic-alpha-3.0.0"]
+[Result "0-1"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pp1p1ppp/2p1p3/8/4P3/1P6/P1PP1PPP/RNBQKBNR b KQkq - 0 1"]
+
+1... d5 2. exd5 Qa5 3. Qe2 Qxd5 4. h4 Nf6 5. h5 Bd6 6. Rh4 Bd7 7. Nc3 Qg5 8.
+Nf3 Qa5 9. Ne4 Be7 10. Ng3 O-O 11. Bb2 c5 12. Ne5 Nc6 13. Nxd7 Nxd7 14. Ra4 Qc7
+15. Rc1 Bd6 16. h6 g6 17. Bg7 Rfe8 18. Qe3 Nb6 19. Rh4 f5 20. Qf3 g5 21. Rh5 g4
+22. Qc3 Nd5 23. Qc4 Bxg3 24. fxg3 Qxg3+ 25. Kd1 Rad8 26. Bd3 Qxg2 27. Rg5 Kf7
+28. c3 Qh1+ 29. Kc2 Qh4 30. Rxf5+ exf5 31. Rf1 Kg8 32. Rxf5 Ne7 33. Bf6 b5 34.
+Bxh4 bxc4 35. Rg5+ Kf8 36. bxc4 Nf6 37. Bf2 a5 38. Bxc5 Ra8 39. Bd6 a4 40. c5
+Rec8 41. Rg7 Ra7 42. Bxh7 Nxh7 43. Rxh7 Re8 44. Be5 a3 45. Rh8+ Kf7 46. Rxe8
+Kxe8 47. h7 Ng6 48. h8=Q+ Nxh8 49. Bxh8 g3 50. Bd4 Rb7 51. Kd3 g2 52. Be3 Rb2
+53. Bf2 Rxa2 54. c6 Rb2 55. c7 Kd7 56. Ke3 a2 57. c8=R Kxc8 58. Kf3 a1=Q 59.
+Kxg2 Rxd2 60. Kf3 Qxc3+ 61. Be3 Rd3 62. Kg4 Rxe3 63. Kg5 Re5+ 64. Kh4 Re4+ 65.
+Kg5 Qf3 66. Kh6 Rg4 67. Kh7 Qh1# 0-1
+
+[Event "kepler-train match"]
+[Round "12"]
+[White "rustic-alpha-3.0.0"]
+[Black "kepler"]
+[Result "1-0"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pp1p1ppp/2p1p3/8/4P3/1P6/P1PP1PPP/RNBQKBNR b KQkq - 0 1"]
+
+1... d5 2. d3 Qf6 3. c3 Nd7 4. Nf3 a5 5. Be3 b5 6. Be2 a4 7. exd5 exd5 8. O-O
+Nh6 9. bxa4 Rxa4 10. Bg5 Qd6 11. c4 f6 12. cxb5 cxb5 13. Bd2 d4 14. Qe1 Ra6 15.
+Bd1+ Ne5 16. Bf4 Nf7 17. Qe4 Qc5 18. Nxd4 f5 19. Qe3 g5 20. Bxe5 Nxe5 21. Re1
+Bd6 22. Nxf5 Bxf5 23. d4 Qb4 24. Bb3 Rf8 25. Nc3 h6 26. Nd5 Qa3 27. dxe5 Bc5
+28. Qf3 Bd7 29. Nf6+ Ke7 30. Rad1 Ra7 31. e6 Kd8 32. Qg3 Kc8 33. exd7+ Rxd7 34.
+Rxd7 Qa5 35. Rdd1 Kb7 36. Re6 Rd8 37. Qf3+ Ka7 38. Re8 Bd6 39. Rxd6 Qe1+ 40.
+Rxe1 Rxd6 41. Re7+ Rd7 42. Rxd7+ Ka6 43. Qc6+ Ka5 44. Ra7+ Kb4 45. Nd5# 1-0
+
+[Event "kepler-train match"]
+[Round "13"]
+[White "kepler"]
+[Black "rustic-alpha-3.0.0"]
+[Result "1-0"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/ppp1ppp1/8/7p/3p4/N3P1PP/PPPP1P2/R1BQKBNR w KQkq - 0 1"]
+
+1. Nf3 c5 2. exd4 cxd4 3. c3 dxc3 4. dxc3 Bd7 5. Ne5 e6 6. Nb5 a6 7. Nd6+ Bxd6
+8. Qxd6 Ne7 9. Bf4 Nf5 10. Qb4 f6 11. Ng6 Rg8 12. O-O-O Qc8 13. Be2 a5 14. Qa3
+b5 15. Bxh5 b4 16. Qb3 a4 17. Qxb4 Nc6 18. Qc4 Nce7 19. Nxe7+ Kxe7 20. Qb4+ Kd8
+21. Rxd7+ Qxd7 22. Rd1 Qxd1+ 23. Bxd1 Ke8 24. Qb7 Rd8 25. Bxa4+ Kf8 26. Bc7 Rd5
+27. Bb3 g6 28. Qc6 Kf7 29. Bxd5 exd5 30. Qxd5+ Kf8 31. Bd8 Rh8 32. Bxf6 Rxh3
+33. g4 Rh7 34. gxf5 gxf5 35. Bd4 Re7 36. Bc5 Ke8 37. b3 Re1+ 38. Kd2 Re7 39.
+Qg8+ Kd7 40. Qg6 Re8 41. Qd6+ Kc8 42. Bb6 Re2+ 43. Kxe2 Kb7 44. Qc7+ Ka6 45. a4
+f4 46. Qa7# 1-0
+
+[Event "kepler-train match"]
+[Round "14"]
+[White "rustic-alpha-3.0.0"]
+[Black "kepler"]
+[Result "1-0"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/ppp1ppp1/8/7p/3p4/N3P1PP/PPPP1P2/R1BQKBNR w KQkq - 0 1"]
+
+1. Nf3 Nc6 2. Bb5 a6 3. Bxc6+ bxc6 4. exd4 Rb8 5. Nc4 Qd5 6. d3 Nf6 7. Nce5 Qd6
+8. Bf4 Rxb2 9. Nxf7 Qe6+ 10. N7e5 Rxa2 11. Rxa2 Qxa2 12. Ng6 Rg8 13. Kf1 Nd5
+14. c4 Nxf4 15. Nxf4 Rh8 16. Ne5 Bf5 17. Nxh5 g6 18. g4 Bd7 19. Nxg6 Rg8 20.
+Ne5 Bh6 21. f4 Qa5 22. Qe2 Qa3 23. Qe4 Qd6 24. Qh7 Rf8 25. Ng6 Kd8 26. Qxh6 Rg8
+27. Ne5 Qxd4 28. Kg2 Kc8 29. Nxc6 Qxd3 30. Nxe7+ Kb7 31. Nxg8 Bc6+ 32. Kh2 Qe2+
+33. Kg3 Bxh1 34. Kh4 Qxc4 35. Ngf6 Qc3 36. Ng3 Bg2 37. Qg5 Bc6 38. Qe5 Qxe5 39.
+fxe5 a5 40. e6 a4 41. Ne2 Kb6 42. e7 a3 43. Nc1 Kc5 44. g5 Kd6 45. g6 Kxe7 46.
+g7 Bd5 47. Nxd5+ Kf7 48. Nxc7 Kxg7 49. Kg5 Kf7 50. Kf5 Ke7 51. Nb5 Kd7 52. Nxa3
+Kd6 53. h4 Kd7 54. h5 Ke8 55. Nd3 Kf8 56. h6 Kg8 57. Kg6 Kf8 58. h7 Ke7 59.
+h8=Q Kd6 60. Qe5+ Kc6 61. Nb4+ Kb7 62. Qg7+ Kb6 63. Qd7 Kc5 64. Nd3+ Kb6 65.
+Nc4+ Ka6 66. Nb4# 1-0
+
+[Event "kepler-train match"]
+[Round "15"]
+[White "kepler"]
+[Black "rustic-alpha-3.0.0"]
+[Result "0-1"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbr1/p1pppppp/1p5n/8/1P6/P1N2P2/2PPP1PP/R1BQKBNR b KQq - 0 1"]
+
+1... d5 2. d4 Nf5 3. g4 e6 4. Nh3 Nd6 5. e4 dxe4 6. fxe4 Bb7 7. Qd3 Qh4+ 8. Nf2
+f5 9. Qg3 Qxg3 10. hxg3 Nxe4 11. Ncxe4 Bxe4 12. Nxe4 fxe4 13. Bg2 Bd6 14. Bxe4
+Bxg3+ 15. Ke2 c6 16. Rxh7 Bd6 17. Kd3 a5 18. b5 Kd7 19. Bh6 Ra7 20. Bxg7 Kc8
+21. Be5 Rxh7 22. Bxh7 Rd8 23. Re1 Bxe5 24. Rxe5 Nd7 25. Rg5 cxb5 26. Rxb5 Rh8
+27. Bg6 Rh3+ 28. Kd2 Rxa3 29. Bf7 Ra4 30. c3 Nf8 31. Rxb6 Kc7 32. Rb5 Ra2+ 33.
+Ke3 a4 34. d5 Ra1 35. Ra5 e5 36. Be8 a3 37. Ra6 a2 38. Kf2 Kb7 39. Bb5 Rh1 40.
+Rxa2 Rh2+ 41. Ke3 Rxa2 42. Ke4 Kb6 43. c4 Re2+ 44. Kf3 Re1 45. Kf2 Rd1 46. Kf3
+Rd4 47. g5 Nh7 48. g6 Nf6 49. d6 Rxd6 50. Kf2 Rd4 51. Ba4 Kc5 52. Ke1 Rg4 53.
+Bc2 e4 54. Bd1 Rg1+ 55. Kd2 Kxc4 56. Kc2 Kd4 57. g7 Rxg7 58. Kd2 e3+ 59. Ke2
+Rg1 60. Bb3 Rg2+ 61. Kf1 e2+ 62. Kxg2 e1=Q 63. Bc2 Ke3 64. Bg6 Qf2+ 65. Kh3 Kf4
+66. Bf5 Qg3# 0-1
+
+[Event "kepler-train match"]
+[Round "16"]
+[White "rustic-alpha-3.0.0"]
+[Black "kepler"]
+[Result "1-0"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbr1/p1pppppp/1p5n/8/1P6/P1N2P2/2PPP1PP/R1BQKBNR b KQq - 0 1"]
+
+1... e5 2. e4 Nc6 3. b5 Nd4 4. Bc4 c6 5. Kf1 a6 6. bxc6 dxc6 7. d3 b5 8. Bb3
+Nxb3 9. cxb3 Ra7 10. Qc2 Rd7 11. Bb2 g5 12. Nd1 Rxd3 13. Bxe5 Rg6 14. Ke2 Rd7
+15. Ne3 g4 16. fxg4 Nxg4 17. Nxg4 Rxg4 18. g3 Rd2+ 19. Qxd2 Rxe4+ 20. Kd1 Bg4+
+21. Kc2 Qxd2+ 22. Kxd2 Rxe5 23. Rf1 Bxa3 24. Nf3 Bb4+ 25. Kc1 Rc5+ 26. Kb2 Bc3+
+27. Ka3 Rf5 28. Nh4 b4+ 29. Ka4 Rd5 30. Nf3 Bf5 31. h4 Bd3 32. Rf2 Kd7 33. Rhh2
+Kc7 34. Nd2 Bb5+ 35. Ka5 f6 36. g4 Kb7 37. g5 f5 38. h5 Be5 39. Kxb4 Bd6+ 40.
+Kc3 Rd3+ 41. Kc2 Bxh2 42. Rxh2 Rg3 43. g6 hxg6 44. h6 Bd3+ 45. Kc1 Re3 46. h7
+Re1+ 47. Kb2 Re8 48. h8=Q Rxh8 49. Rxh8 c5 50. Rh6 f4 51. Rh4 Bf5 52. Rxf4 Kc6
+53. Nf3 Kd5 54. Nh4 Ke5 55. Rc4 Be4 56. Rxc5+ Kf4 57. Rc4 Ke3 58. Rxe4+ Kxe4
+59. Nxg6 Kf5 60. Nh4+ Ke4 61. Kc2 Kd4 62. Nf3+ Ke4 63. Ne1 Kd5 64. Kc3 Kc5 65.
+Nd3+ Kb5 66. Kd4 Kc6 67. Kc4 a5 68. Nb2 Kb6 69. Na4+ Kc6 70. Nc3 Kb6 71. Kd5
+Kb7 72. Kc5 Kc7 73. Nb5+ Kd7 74. Nd4 Ke7 75. Nc6+ Ke6 76. Nxa5 Ke5 77. b4 Kf4
+78. b5 Kf3 79. b6 Kf4 80. b7 Kg5 81. Nb3 Kf6 82. b8=Q Kf5 83. Nd4+ Kg4 84. Qg8+
+Kf4 85. Qg1 Ke5 86. Qf1 Ke4 87. Qf3+ Ke5 88. Qf5# 1-0
+
+[Event "kepler-train match"]
+[Round "17"]
+[White "kepler"]
+[Black "rustic-alpha-3.0.0"]
+[Result "1-0"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pppp2pp/8/5p2/1P2p3/2P1P3/P2P1PPP/RNBQKBNR w KQkq f6 0 1"]
+
+1. g4 d5 2. gxf5 Bxf5 3. Ne2 Nf6 4. h3 Bd6 5. Na3 a5 6. bxa5 Rxa5 7. Nb5 Rxb5
+8. Nd4 Rc5 9. Nxf5 O-O 10. Ba3 Ra5 11. Nxd6 cxd6 12. Bb4 Ra7 13. a4 Nc6 14. d4
+Nxb4 15. cxb4 Qc8 16. Rc1 Qd7 17. Bb5 Qf5 18. Qe2 h5 19. Kf1 g5 20. Rc7 g4 21.
+Rg1 Rf7 22. hxg4 hxg4 23. Qc2 Rf8 24. a5 Rfa8 25. Rg3 Nh5 26. Rg2 Nf6 27. f4
+Kh8 28. Rh2+ Kg8 29. Rh4 g3 30. Qg2 Qg6 31. Qh3 g2+ 32. Kg1 Kf8 33. Qe6 Ng8 34.
+Qxg6 Ne7 35. Rh8+ Ng8 36. Rxg8# 1-0
+
+[Event "kepler-train match"]
+[Round "18"]
+[White "rustic-alpha-3.0.0"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pppp2pp/8/5p2/1P2p3/2P1P3/P2P1PPP/RNBQKBNR w KQkq f6 0 1"]
+
+1. Be2 Qf6 2. Qb3 a5 3. bxa5 h5 4. Bxh5+ Rxh5 5. Qxg8 Rxa5 6. Qc4 Nc6 7. d4
+exd3 8. Qxd3 b6 9. Qd1 Rh6 10. Nf3 Ba6 11. Bd2 Bc4 12. Qc2 Qg6 13. Rg1 Bd5 14.
+Kf1 Qg4 15. h3 Qc4+ 16. Ke1 Bxf3 17. gxf3 Ne5 18. Rg3 Nd3+ 19. Kd1 Rb5 20. e4
+f4 21. Rg1 Rb2 22. Qxb2 Nxb2+ 23. Kc2 Nd3 24. Bc1 Nxc1 25. Rxc1 Qa4+ 26. Kd2
+Rxh3 27. c4 Ba3 28. Nxa3 Qxa3 29. Rc2 Rh2 30. Rf1 Qe3+ 31. Kd1 Qd3+ 32. Kc1
+Qxf1+ 33. Kb2 Rxf2 34. Rxf2 Qxf2+ 35. Ka1 Qxf3 36. Kb2 Qf2+ 37. Kc3 f3 38. a4
+Qe3+ 39. Kb4 Qc5+ 40. Kb3 f2 41. Kc3 f1=Q 42. a5 Qcxc4+ 43. Kb2 Qfc1# 0-1
+
+[Event "kepler-train match"]
+[Round "19"]
+[White "kepler"]
+[Black "rustic-alpha-3.0.0"]
+[Result "1-0"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pppp2pp/4p3/5p2/8/P5P1/1PPPPP1P/RNBQKBNR w KQkq - 0 1"]
+
+1. d4 Be7 2. d5 Nf6 3. Nc3 d6 4. Bg2 exd5 5. Nxd5 Nxd5 6. Qxd5 c6 7. Qd3 O-O 8.
+Nh3 Qa5+ 9. Bd2 Qe5 10. O-O-O d5 11. Nf4 Re8 12. h4 Bd7 13. Nxd5 Bc5 14. Bf4
+Qxe2 15. Nc7 Bxf2 16. Qb3+ Kh8 17. Nxe8 Bb6 18. Rhe1 Qxe8 19. Rxe8+ Bxe8 20.
+Rd8 Bxd8 21. Qxb7 Kg8 22. Qxa8 Bb6 23. Bf1 g5 24. Qxb8 Kf8 25. Bd6+ Kg7 26.
+Qxe8 Be3+ 27. Qxe3 h6 28. Qe7+ Kg6 29. h5+ Kxh5 30. Qe8+ Kg4 31. Qe2# 1-0
+
+[Event "kepler-train match"]
+[Round "20"]
+[White "rustic-alpha-3.0.0"]
+[Black "kepler"]
+[Result "0-1"]
+[Termination "checkmate"]
+[SetUp "1"]
+[FEN "rnbqkbnr/pppp2pp/4p3/5p2/8/P5P1/1PPPPP1P/RNBQKBNR w KQkq - 0 1"]
+
+1. d4 Nh6 2. e4 g6 3. d5 b6 4. Bg2 Bb7 5. Qd4 Nf7 6. exf5 gxf5 7. Bf4 exd5 8.
+Bxd5 c6 9. Bxf7+ Kxf7 10. Be5 Qe7 11. Qc4+ Ke8 12. Qe2 Rg8 13. Bf6 Qxe2+ 14.
+Nxe2 c5 15. O-O Kf7 16. Bh4 Nc6 17. Nd2 Bh6 18. Nf3 Rae8 19. Nc3 Na5 20. Ne1
+Bc6 21. Nd3 Nc4 22. Nb1 Rg4 23. h3 Rxh4 24. gxh4 Rg8+ 25. Kh2 Rg2+ 26. Kh1
+Rxf2+ 27. Kg1 Rg2+ 28. Kh1 Rxc2+ 29. Kg1 Rg2+ 30. Kh1 Rxb2+ 31. Kg1 Rg2+ 32.
+Kh1 Ra2+ 33. Kg1 Be3+ 34. Nf2 Rxa1 35. Nd2 Bxf2+ 36. Kxf2 Ra2 37. Ke1 Nxd2 38.
+Rxf5+ Ke6 39. Rh5 Nf3+ 40. Kd1 Be4 41. Rh6+ Ke7 42. Kc1 Nd4 43. Kd1 Rxa3 44.
+Ke1 Rxh3 45. Kf1 Rh2 46. Ke1 Bc2 47. Rxh7+ Kf6 48. Rxd7 Nf3+ 49. Kf1 Bf5 50.
+Rd6+ Kf7 51. Rd2 Rxd2 52. h5 Bh3# 0-1
+
